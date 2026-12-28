@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.185.1](https://github.com/openfoodfacts/open-prices-frontend/compare/v1.185.0...v1.185.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **Products:** add/edit OFF product: only send the filled product fields ([#2707](https://github.com/openfoodfacts/open-prices-frontend/issues/2707)) ([2a8bf04](https://github.com/openfoodfacts/open-prices-frontend/commit/2a8bf040e02bf95aa6fd881d3e218d4dcaabe07a))
+
+
+### Technical
+
+* **AGENTS:** revert the AI disclosure guidelines ([#2615](https://github.com/openfoodfacts/open-prices-frontend/issues/2615)) (needs discussion) ([#2709](https://github.com/openfoodfacts/open-prices-frontend/issues/2709)) ([f654562](https://github.com/openfoodfacts/open-prices-frontend/commit/f654562bac9fb885964a306ca79350fb2b48fa00))
+* **Data:** update generated data from taxonomies ([#2708](https://github.com/openfoodfacts/open-prices-frontend/issues/2708)) ([4453553](https://github.com/openfoodfacts/open-prices-frontend/commit/445355372debdb1b5d922c1aa99ffb7ca05b4c7e))
+* **l10n:** New Crowdin translations to review and merge ([#2706](https://github.com/openfoodfacts/open-prices-frontend/issues/2706)) ([69d3202](https://github.com/openfoodfacts/open-prices-frontend/commit/69d32021f0bdf634b8bf403264ebc1af0bff04e8))
+* Update AGENTS.md with AI disclosure guidelines ([#2615](https://github.com/openfoodfacts/open-prices-frontend/issues/2615)) ([baa2ce5](https://github.com/openfoodfacts/open-prices-frontend/commit/baa2ce55af18e2c49aa52beaf8d238ade3cf9984))
+
 ## [1.185.0](https://github.com/openfoodfacts/open-prices-frontend/compare/v1.184.1...v1.185.0) (2026-12-22)
 
 
